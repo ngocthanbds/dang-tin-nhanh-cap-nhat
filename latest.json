@@ -1,0 +1,12 @@
+{
+  "phienBan": "0.2.1",
+  "ngay": "2026-12-25",
+  "ghiChu": [
+    "Màn Cần anh không còn báo tài khoản mẫu của trang giả lập trên bản cài.",
+    "Bản thử nút Cập nhật: nếu anh thấy bản này qua nút Cập nhật là đường cập nhật đã chạy."
+  ],
+  "goi": "goi/app-0.2.1.zip",
+  "sha256": "f47ea33f3fd2f5fcc01040e049ef08840e065a696279bdaf84f0c9f5b970ce5c",
+  "kichThuoc": 3760294,
+  "electron": "33.4.11"
+}
