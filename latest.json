@@ -1,12 +1,13 @@
 {
-  "phienBan": "0.2.3",
-  "ngay": "2026-12-25",
+  "phienBan": "0.2.4",
+  "ngay": "2026-12-26",
   "ghiChu": [
-    "Bản thử nút Cập nhật: thấy bản này qua nút Cập nhật là đường cập nhật đã chạy.",
-    "Mã chương trình giống 0.2.2."
+    "Đồng bộ PC và laptop: Cài đặt > Đồng bộ giữa các máy, chọn cùng một thư mục Syncthing trên hai máy.",
+    "Sang máy kia: tin, kho tin, ảnh đã nén, lịch sử đăng, nội dung từng trang, cài đặt trang và từ điển biến thể. Tài khoản và mật khẩu không đồng bộ.",
+    "Chống đăng trùng giữa hai máy: tin đã đăng hoặc đang đăng ở máy kia lên trang nào thì máy này bỏ qua trang đó và báo."
   ],
-  "goi": "goi/app-0.2.3.zip",
-  "sha256": "aaedaffd6656c95e9415a0fa34d07b1b30568f5b8d19235c5b5e03c6be749eda",
-  "kichThuoc": 3763462,
+  "goi": "goi/app-0.2.4.zip",
+  "sha256": "fbeb91454c82d1bb5b6a772b9a5990489fbc2e2f85d299f99ce323fe2d919dfd",
+  "kichThuoc": 3774675,
   "electron": "33.4.11"
 }
