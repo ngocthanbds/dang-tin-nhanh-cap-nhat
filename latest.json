@@ -1,13 +1,14 @@
 {
-  "phienBan": "0.2.4",
-  "ngay": "2026-12-26",
+  "phienBan": "0.2.5",
+  "ngay": "2026-12-29",
   "ghiChu": [
-    "Đồng bộ PC và laptop: Cài đặt > Đồng bộ giữa các máy, chọn cùng một thư mục Syncthing trên hai máy.",
-    "Sang máy kia: tin, kho tin, ảnh đã nén, lịch sử đăng, nội dung từng trang, cài đặt trang và từ điển biến thể. Tài khoản và mật khẩu không đồng bộ.",
-    "Chống đăng trùng giữa hai máy: tin đã đăng hoặc đang đăng ở máy kia lên trang nào thì máy này bỏ qua trang đó và báo."
+    "Nút Nhập bài đệ soạn ở màn Soạn tin: dán khối bài soạn ở Claude Duet là thành tin mới, ảnh thêm như thường.",
+    "AI tự sửa lỗi bằng API 50M (bật trong Cài đặt > AI tự sửa lỗi): trang từ chối vì nội dung thì AI sửa bài rồi đăng lại trang đó, tối đa 5 lần, không đổi giá, diện tích, địa danh.",
+    "Màn Tự sửa lỗi: báo cáo từng trang, luật app học được theo trang (đồng bộ sang máy kia), nút chép báo cáo đã che số điện thoại.",
+    "Tin đã bấm Đăng, chưa xác nhận hoặc đang chờ duyệt thì không đăng lại."
   ],
-  "goi": "goi/app-0.2.4.zip",
-  "sha256": "fbeb91454c82d1bb5b6a772b9a5990489fbc2e2f85d299f99ce323fe2d919dfd",
-  "kichThuoc": 3774675,
+  "goi": "goi/app-0.2.5.zip",
+  "sha256": "2a9342c8c4f3697858d160fa652b00b436c1bda930c734aa229453195af4a59a",
+  "kichThuoc": 3789932,
   "electron": "33.4.11"
 }
