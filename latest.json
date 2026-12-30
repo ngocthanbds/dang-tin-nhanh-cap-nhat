@@ -1,14 +1,14 @@
 {
-  "phienBan": "0.2.5",
-  "ngay": "2026-12-29",
+  "phienBan": "0.2.6",
+  "ngay": "2026-12-30",
   "ghiChu": [
-    "Nút Nhập bài đệ soạn ở màn Soạn tin: dán khối bài soạn ở Claude Duet là thành tin mới, ảnh thêm như thường.",
-    "AI tự sửa lỗi bằng API 50M (bật trong Cài đặt > AI tự sửa lỗi): trang từ chối vì nội dung thì AI sửa bài rồi đăng lại trang đó, tối đa 5 lần, không đổi giá, diện tích, địa danh.",
-    "Màn Tự sửa lỗi: báo cáo từng trang, luật app học được theo trang (đồng bộ sang máy kia), nút chép báo cáo đã che số điện thoại.",
-    "Tin đã bấm Đăng, chưa xác nhận hoặc đang chờ duyệt thì không đăng lại."
+    "Thử kết nối API 50M dùng ngay khóa, địa chỉ, mô hình anh đang gõ (chưa bấm Lưu cũng thử được).",
+    "Địa chỉ API có hoặc không có /v1 đều được; đọc được cả nguồn API kiểu OpenAI.",
+    "Nút Xem mô hình: lấy danh sách mô hình nguồn API cho dùng để anh chọn.",
+    "Lời báo lỗi rõ hơn: ghi mã lỗi và lời gốc của trang API (đã che khóa), không còn dòng tiếng Anh."
   ],
-  "goi": "goi/app-0.2.5.zip",
-  "sha256": "2a9342c8c4f3697858d160fa652b00b436c1bda930c734aa229453195af4a59a",
-  "kichThuoc": 3789932,
+  "goi": "goi/app-0.2.6.zip",
+  "sha256": "0011a57965c79354d727045be6e5ee3697793381d6d04d5a9fb499044c95cf63",
+  "kichThuoc": 3791748,
   "electron": "33.4.11"
 }
