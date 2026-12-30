@@ -1,14 +1,15 @@
 {
-  "phienBan": "0.2.6",
+  "phienBan": "0.2.7",
   "ngay": "2026-12-30",
   "ghiChu": [
-    "Thử kết nối API 50M dùng ngay khóa, địa chỉ, mô hình anh đang gõ (chưa bấm Lưu cũng thử được).",
-    "Địa chỉ API có hoặc không có /v1 đều được; đọc được cả nguồn API kiểu OpenAI.",
-    "Nút Xem mô hình: lấy danh sách mô hình nguồn API cho dùng để anh chọn.",
-    "Lời báo lỗi rõ hơn: ghi mã lỗi và lời gốc của trang API (đã che khóa), không còn dòng tiếng Anh."
+    "Địa chỉ Khánh Hòa chọn từ danh sách: 65 xã/phường mới sau 1/7/2025 (gồm Ninh Thuận cũ), chọn xã cũ tự gợi ý xã mới và ngược lại; vẫn gõ tay được.",
+    "Ô Tên đường gợi ý những đường anh đã dùng ở cùng xã/phường.",
+    "Nút AI đọc sổ ở màn Soạn tin: chọn ảnh sổ, AI đọc diện tích, loại đất, cạnh thửa, địa chỉ; app tự tính lại từ tọa độ để kiểm, anh duyệt rồi mới điền. Tên chủ, số giấy tờ được bỏ qua.",
+    "Tài khoản chung có thêm Email và Số điện thoại đăng nhập: trang dùng kiểu nào app chọn kiểu đó.",
+    "Dán bài có chữ \"Tiêu đề:\" ở đầu thì app tự bỏ; ô Địa chỉ không còn lặp tên tỉnh."
   ],
-  "goi": "goi/app-0.2.6.zip",
-  "sha256": "0011a57965c79354d727045be6e5ee3697793381d6d04d5a9fb499044c95cf63",
-  "kichThuoc": 3791748,
+  "goi": "goi/app-0.2.7.zip",
+  "sha256": "2aa73776871e06bf3984e8c885124fa31087dc6f3f38739d71b4c8f4edbf50fb",
+  "kichThuoc": 3802215,
   "electron": "33.4.11"
 }
