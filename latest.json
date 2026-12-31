@@ -1,15 +1,16 @@
 {
-  "phienBan": "0.2.7",
-  "ngay": "2026-12-30",
+  "phienBan": "0.2.8",
+  "ngay": "2026-12-31",
   "ghiChu": [
-    "Địa chỉ Khánh Hòa chọn từ danh sách: 65 xã/phường mới sau 1/7/2025 (gồm Ninh Thuận cũ), chọn xã cũ tự gợi ý xã mới và ngược lại; vẫn gõ tay được.",
-    "Ô Tên đường gợi ý những đường anh đã dùng ở cùng xã/phường.",
-    "Nút AI đọc sổ ở màn Soạn tin: chọn ảnh sổ, AI đọc diện tích, loại đất, cạnh thửa, địa chỉ; app tự tính lại từ tọa độ để kiểm, anh duyệt rồi mới điền. Tên chủ, số giấy tờ được bỏ qua.",
-    "Tài khoản chung có thêm Email và Số điện thoại đăng nhập: trang dùng kiểu nào app chọn kiểu đó.",
-    "Dán bài có chữ \"Tiêu đề:\" ở đầu thì app tự bỏ; ô Địa chỉ không còn lặp tên tỉnh."
+    "Nút \"Đăng nhập tất cả\" (mục Tài khoản) đăng nhập thật bằng tài khoản đã lưu: thử kiểu trang ghi trước, rồi tên đăng nhập, email; mỗi trang tối đa 2 lần, nghỉ vài giây giữa các trang. Nút cũ đổi tên thành \"Xem phiên đang có (không đăng nhập)\".",
+    "Trang không vào được có nút Xem lý do: từng lần thử, trang trả lời ra sao, kèm ảnh chụp trang (ô mật khẩu đã che).",
+    "Lớp chặn an toàn: không bấm mua gói, nạp tiền, thanh toán, VIP, đăng ký, đổi mật khẩu, nhắn tin; dừng khi trang chuyển tới trang thanh toán; ghi nhật ký bấm.",
+    "Nhịp đăng chống spam: nghỉ 20 giây giữa hai trang bất kỳ, cộng thêm ngẫu nhiên (chỉnh trong Cài đặt > Đăng tin).",
+    "Tin trùng trên cùng trang bị chặn hẳn (bật lại nút Vẫn đăng trong Cài đặt nếu cần).",
+    "Màn mới Hồ sơ trang: miễn phí hay tính phí, hạn mức, đăng nhập, lần đăng cuối và lý do lỗi, ghi nguồn; xuất Excel (CSV)."
   ],
-  "goi": "goi/app-0.2.7.zip",
-  "sha256": "2aa73776871e06bf3984e8c885124fa31087dc6f3f38739d71b4c8f4edbf50fb",
-  "kichThuoc": 3802215,
+  "goi": "goi/app-0.2.8.zip",
+  "sha256": "9662a9a83a23221c1d689e5e76899824d49985e789c4e88c98eee66e4e475982",
+  "kichThuoc": 3810456,
   "electron": "33.4.11"
 }
