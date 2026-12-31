@@ -1,16 +1,15 @@
 {
-  "phienBan": "0.2.8",
+  "phienBan": "0.2.9",
   "ngay": "2026-12-31",
   "ghiChu": [
-    "Nút \"Đăng nhập tất cả\" (mục Tài khoản) đăng nhập thật bằng tài khoản đã lưu: thử kiểu trang ghi trước, rồi tên đăng nhập, email; mỗi trang tối đa 2 lần, nghỉ vài giây giữa các trang. Nút cũ đổi tên thành \"Xem phiên đang có (không đăng nhập)\".",
-    "Trang không vào được có nút Xem lý do: từng lần thử, trang trả lời ra sao, kèm ảnh chụp trang (ô mật khẩu đã che).",
-    "Lớp chặn an toàn: không bấm mua gói, nạp tiền, thanh toán, VIP, đăng ký, đổi mật khẩu, nhắn tin; dừng khi trang chuyển tới trang thanh toán; ghi nhật ký bấm.",
-    "Nhịp đăng chống spam: nghỉ 20 giây giữa hai trang bất kỳ, cộng thêm ngẫu nhiên (chỉnh trong Cài đặt > Đăng tin).",
-    "Tin trùng trên cùng trang bị chặn hẳn (bật lại nút Vẫn đăng trong Cài đặt nếu cần).",
-    "Màn mới Hồ sơ trang: miễn phí hay tính phí, hạn mức, đăng nhập, lần đăng cuối và lý do lỗi, ghi nguồn; xuất Excel (CSV)."
+    "Đăng nhập tất cả sửa theo lần chạy thật: app bấm nút Đăng nhập trên trang chủ, chờ trang tải, đóng thông báo cookie (chỉ bấm Từ chối hoặc Đóng), thử thêm các địa chỉ /dang-nhap, /login.",
+    "Chỉ điền khi ô tên và ô mật khẩu cùng một form; không bấm nút hiện mật khẩu, Google, Zalo, Facebook; không mở link dẫn sang trang khác. Ảnh lỗi che mọi ô nhập.",
+    "Xem lý do ghi lý do cụ thể từng lần thử: tên miền hết hạn, trang đã gộp về trang khác, hỏi mã OTP, sai mật khẩu, trang không kết nối được. Bộ đếm tách Không thấy form, Trang đã chuyển, Lỗi khác.",
+    "Nút Ghi lại trang quản lý tin (chỉ đọc, che thông tin cá nhân) để chuẩn bị úp tin và xóa tin thừa.",
+    "Tự đăng nhập lại theo giờ và Hộp lệnh nhận bài từ điện thoại: mặc định tắt, bật trong Cài đặt > Khác."
   ],
-  "goi": "goi/app-0.2.8.zip",
-  "sha256": "9662a9a83a23221c1d689e5e76899824d49985e789c4e88c98eee66e4e475982",
-  "kichThuoc": 3810456,
+  "goi": "goi/app-0.2.9.zip",
+  "sha256": "9745d511242c8bf6346921dc16a35c778577b7e4fb25f69c960d23d384421a36",
+  "kichThuoc": 3820785,
   "electron": "33.4.11"
 }
