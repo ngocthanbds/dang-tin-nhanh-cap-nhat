@@ -1,15 +1,13 @@
 {
-  "phienBan": "0.2.10",
+  "phienBan": "0.2.11",
   "ngay": "2027-01-02",
   "ghiChu": [
-    "Đăng nhập tất cả thử lại các trang lần trước chưa vào vì không thấy form hoặc lỗi trang. Trang đã hỏi mã OTP, captcha hay kiểm tra người thật thì không gửi lại tự động.",
-    "Đăng nhập hai bước (nhập số điện thoại, bấm Tiếp tục rồi mới tới mật khẩu), ví dụ Chợ Tốt; chỉ làm trong khung đăng nhập của đúng trang.",
-    "Khung đăng nhập tự tải lại (ví dụ Muaban) không còn làm hỏng lần đăng nhập.",
-    "Trang bật kiểm tra người thật (Cloudflare) hoặc captcha: app chờ tối đa 15 giây, không vượt, ghi rõ lý do để anh đăng nhập tay một lần.",
-    "Tự đóng hộp bật lên kiểu \"Theo dõi\" bằng nút Không, cảm ơn."
+    "Nhận ra trang đã đăng nhập khi thấy nút Đăng xuất hoặc Thoát và không còn ô mật khẩu, không còn nút Đăng nhập (ví dụ 5giay).",
+    "Trang tải chậm được chờ tới 40 giây; trang chậm hoặc tự chuyển giữa chừng được thử lại một lần, chỉ khi chưa bấm gửi mật khẩu.",
+    "Trang tải lại sau khi bấm Đăng nhập không còn bị báo lỗi nhầm."
   ],
-  "goi": "goi/app-0.2.10.zip",
-  "sha256": "eebfae4c241b0c3fe69724326d77ef3809af0d33bbdfb7ce1fecdf6edaa25c0f",
-  "kichThuoc": 3822355,
+  "goi": "goi/app-0.2.11.zip",
+  "sha256": "203e6fac7786aa92aa517ff5fc01bd7da146e091c6fcbe99899b74094c52fca9",
+  "kichThuoc": 3822876,
   "electron": "33.4.11"
 }
