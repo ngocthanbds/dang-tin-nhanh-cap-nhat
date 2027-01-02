@@ -1,15 +1,15 @@
 {
-  "phienBan": "0.2.9",
-  "ngay": "2026-12-31",
+  "phienBan": "0.2.10",
+  "ngay": "2027-01-02",
   "ghiChu": [
-    "Đăng nhập tất cả sửa theo lần chạy thật: app bấm nút Đăng nhập trên trang chủ, chờ trang tải, đóng thông báo cookie (chỉ bấm Từ chối hoặc Đóng), thử thêm các địa chỉ /dang-nhap, /login.",
-    "Chỉ điền khi ô tên và ô mật khẩu cùng một form; không bấm nút hiện mật khẩu, Google, Zalo, Facebook; không mở link dẫn sang trang khác. Ảnh lỗi che mọi ô nhập.",
-    "Xem lý do ghi lý do cụ thể từng lần thử: tên miền hết hạn, trang đã gộp về trang khác, hỏi mã OTP, sai mật khẩu, trang không kết nối được. Bộ đếm tách Không thấy form, Trang đã chuyển, Lỗi khác.",
-    "Nút Ghi lại trang quản lý tin (chỉ đọc, che thông tin cá nhân) để chuẩn bị úp tin và xóa tin thừa.",
-    "Tự đăng nhập lại theo giờ và Hộp lệnh nhận bài từ điện thoại: mặc định tắt, bật trong Cài đặt > Khác."
+    "Đăng nhập tất cả thử lại các trang lần trước chưa vào vì không thấy form hoặc lỗi trang. Trang đã hỏi mã OTP, captcha hay kiểm tra người thật thì không gửi lại tự động.",
+    "Đăng nhập hai bước (nhập số điện thoại, bấm Tiếp tục rồi mới tới mật khẩu), ví dụ Chợ Tốt; chỉ làm trong khung đăng nhập của đúng trang.",
+    "Khung đăng nhập tự tải lại (ví dụ Muaban) không còn làm hỏng lần đăng nhập.",
+    "Trang bật kiểm tra người thật (Cloudflare) hoặc captcha: app chờ tối đa 15 giây, không vượt, ghi rõ lý do để anh đăng nhập tay một lần.",
+    "Tự đóng hộp bật lên kiểu \"Theo dõi\" bằng nút Không, cảm ơn."
   ],
-  "goi": "goi/app-0.2.9.zip",
-  "sha256": "9745d511242c8bf6346921dc16a35c778577b7e4fb25f69c960d23d384421a36",
-  "kichThuoc": 3820785,
+  "goi": "goi/app-0.2.10.zip",
+  "sha256": "eebfae4c241b0c3fe69724326d77ef3809af0d33bbdfb7ce1fecdf6edaa25c0f",
+  "kichThuoc": 3822355,
   "electron": "33.4.11"
 }
